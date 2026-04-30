@@ -1,0 +1,21 @@
+flask
+flask-login
+flask-sqlalchemy
+flask-migrate
+werkzeug
+python-dotenv
+pandas
+openpyxl
+gunicorn
+psycopg2-binary
+plotly
+
+streamlit
+
+pandas
+
+plotly
+
+mysql-connector-python (if using your MySQL DB)
+
+sqlalchemy
